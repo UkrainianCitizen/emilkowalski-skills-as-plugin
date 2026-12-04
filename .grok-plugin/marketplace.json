@@ -1,0 +1,15 @@
+{
+  "name": "emilkowalski-skills",
+  "description": "Skills for designers and engineers to build better user interfaces.",
+  "owner": {
+    "name": "Emil Kowalski"
+  },
+  "plugins": [
+    {
+      "name": "emilkowalski-skills",
+      "description": "Animation, Apple design rules, UI stress tests, motion audits, and related design-engineering skills.",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}
