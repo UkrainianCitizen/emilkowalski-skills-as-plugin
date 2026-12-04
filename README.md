@@ -1,4 +1,4 @@
-> **Fork note:** This is a fork of [emilkowalski/skills](https://github.com/emilkowalski/skills) that adds Claude Code plugin support (`.claude-plugin/plugin.json` and `marketplace.json`) and extends some skills with material upstream lacks. Upstream does not accept outside pull requests, so the plugin layer and the extensions live only here. Skills not listed below are unchanged.
+> **Fork note:** This is a fork of [emilkowalski/skills](https://github.com/emilkowalski/skills) that adds Claude Code plugin support (`.claude-plugin/plugin.json` and `marketplace.json`), Grok plugin support (`.grok-plugin/plugin.json` and `marketplace.json`), and extends some skills with material upstream lacks. Upstream does not accept outside pull requests, so the plugin layer and the extensions live only here. Skills not listed below are unchanged.
 >
 > Changes to skills in this fork:
 >
@@ -24,10 +24,21 @@
 > - **apple-design** — §24 Changing the app's language, new, plus a Quick Reference row and "changing the app's language" in the skill description. Apple's guidance for an app that offers a language option: never set the language in code, send people to the app's page in Settings, show the current language on the control that opens it, and restore the person's place after the relaunch in the new language. Every rule is a word-for-word quote. Sources, read 2026-11-27: WWDC19 session 403 *Creating Great Localized Experiences with Xcode 11* and UIKit's `openSettingsURLString` page.
 > - **Source links:** every rule this fork adds or corrects in the skills names its source with an inline link and the date it was read, so each claim is one fetch to verify. Upstream lines the fork has not changed keep their original form.
 >
+> Claude Code:
+>
 > ```bash
 > /plugin marketplace add UkrainianCitizen/emilkowalski-skills-as-plugin
 > /plugin install emilkowalski-skills@emilkowalski-skills
 > ```
+>
+> Grok:
+>
+> ```bash
+> grok plugin marketplace add UkrainianCitizen/emilkowalski-skills-as-plugin
+> grok plugin install emilkowalski-skills --trust
+> ```
+>
+> To wire the plugin into another repository with committed project config, give an agent [docs/install-grok-in-repo.md](docs/install-grok-in-repo.md).
 
 
 <a href="https://aiforui.dev/">
@@ -58,12 +69,21 @@ You can stay up to date with my skills here:
 npx skills@latest add emilkowalski/skills
 ```
 
-Or, in Claude Code, as a plugin:
+Or, in Claude Code, as a plugin (this fork's marketplace):
 
 ```bash
-/plugin marketplace add emilkowalski/skills
+/plugin marketplace add UkrainianCitizen/emilkowalski-skills-as-plugin
 /plugin install emilkowalski-skills@emilkowalski-skills
 ```
+
+Or, in Grok:
+
+```bash
+grok plugin marketplace add UkrainianCitizen/emilkowalski-skills-as-plugin
+grok plugin install emilkowalski-skills --trust
+```
+
+Project setup for Grok (committed config and verification steps) is in [docs/install-grok-in-repo.md](docs/install-grok-in-repo.md).
 
 Every skill page at [aiforui.dev/skills](https://aiforui.dev/skills) shows when to use the skill, an example of the result, and prompts to try.
 
